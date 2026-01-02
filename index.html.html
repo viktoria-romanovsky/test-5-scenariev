@@ -1,0 +1,1092 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>5 денежных сценариев, которые крадут ваши деньги | Виктория Романовских</title>
+    <meta name="description" content="Пройдите бесплатный тест за 7 минут и узнайте, какой денежный сценарий блокирует ваш доход. Психолог Виктория Романовских.">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=Source+Sans+3:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            /* Colors */
+            --gold: #D4AF37;
+            --gold-light: #E8C968;
+            --gold-dark: #B8941F;
+            --navy: #0A1628;
+            --navy-light: #1A2B45;
+            --green: #16A085;
+            --green-dark: #0E6D5A;
+            --cream: #FFF8E7;
+            --white: #FFFFFF;
+            --gray: #6B7280;
+            --gray-light: #E5E7EB;
+            --red: #E74C3C;
+            
+            /* Typography */
+            --font-display: 'Playfair Display', serif;
+            --font-body: 'Source Sans 3', sans-serif;
+            
+            /* Spacing */
+            --section-padding: clamp(60px, 10vw, 120px);
+            --container-width: 1200px;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: var(--font-body);
+            line-height: 1.7;
+            color: var(--navy);
+            background: var(--white);
+            overflow-x: hidden;
+        }
+        
+        /* Container */
+        .container {
+            max-width: var(--container-width);
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+        
+        /* Hero Section */
+        .hero {
+            position: relative;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            background: linear-gradient(135deg, var(--navy) 0%, var(--navy-light) 100%);
+            overflow: hidden;
+        }
+        
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: 
+                radial-gradient(circle at 20% 20%, rgba(212, 175, 55, 0.1) 0%, transparent 50%),
+                radial-gradient(circle at 80% 80%, rgba(22, 160, 133, 0.1) 0%, transparent 50%);
+            animation: pulse 8s ease-in-out infinite;
+        }
+        
+        @keyframes pulse {
+            0%, 100% { opacity: 0.5; }
+            50% { opacity: 1; }
+        }
+        
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            max-width: 800px;
+            animation: fadeInUp 1s ease-out;
+        }
+        
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .hero-label {
+            display: inline-block;
+            padding: 8px 20px;
+            background: rgba(212, 175, 55, 0.2);
+            border: 1px solid var(--gold);
+            border-radius: 30px;
+            color: var(--gold);
+            font-size: 14px;
+            font-weight: 600;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            margin-bottom: 24px;
+            animation: fadeInUp 1s ease-out 0.2s both;
+        }
+        
+        .hero h1 {
+            font-family: var(--font-display);
+            font-size: clamp(36px, 5vw, 64px);
+            font-weight: 900;
+            line-height: 1.1;
+            color: var(--white);
+            margin-bottom: 24px;
+            animation: fadeInUp 1s ease-out 0.4s both;
+        }
+        
+        .hero h1 .highlight {
+            color: var(--gold);
+            position: relative;
+            display: inline-block;
+        }
+        
+        .hero h1 .highlight::after {
+            content: '';
+            position: absolute;
+            bottom: -4px;
+            left: 0;
+            width: 100%;
+            height: 3px;
+            background: linear-gradient(90deg, var(--gold), var(--gold-light));
+            animation: slideIn 0.8s ease-out 1s both;
+        }
+        
+        @keyframes slideIn {
+            from {
+                width: 0;
+            }
+            to {
+                width: 100%;
+            }
+        }
+        
+        .hero-subtitle {
+            font-size: clamp(18px, 2.5vw, 24px);
+            color: var(--cream);
+            margin-bottom: 32px;
+            font-weight: 300;
+            animation: fadeInUp 1s ease-out 0.6s both;
+        }
+        
+        .hero-stats {
+            display: flex;
+            gap: 40px;
+            margin-bottom: 40px;
+            animation: fadeInUp 1s ease-out 0.8s both;
+        }
+        
+        .stat {
+            text-align: left;
+        }
+        
+        .stat-number {
+            font-family: var(--font-display);
+            font-size: 48px;
+            font-weight: 700;
+            color: var(--gold);
+            display: block;
+            line-height: 1;
+        }
+        
+        .stat-label {
+            font-size: 14px;
+            color: var(--gray-light);
+            margin-top: 8px;
+            display: block;
+        }
+        
+        .cta-button {
+            display: inline-block;
+            padding: 20px 48px;
+            background: linear-gradient(135deg, var(--gold), var(--gold-light));
+            color: var(--navy);
+            font-family: var(--font-body);
+            font-size: 18px;
+            font-weight: 700;
+            text-decoration: none;
+            border-radius: 50px;
+            border: none;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 10px 30px rgba(212, 175, 55, 0.3);
+            animation: fadeInUp 1s ease-out 1s both;
+        }
+        
+        .cta-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 40px rgba(212, 175, 55, 0.5);
+        }
+        
+        /* Scroll indicator */
+        .scroll-indicator {
+            position: absolute;
+            bottom: 40px;
+            left: 50%;
+            transform: translateX(-50%);
+            animation: bounce 2s infinite;
+        }
+        
+        @keyframes bounce {
+            0%, 20%, 50%, 80%, 100% {
+                transform: translateX(-50%) translateY(0);
+            }
+            40% {
+                transform: translateX(-50%) translateY(-10px);
+            }
+            60% {
+                transform: translateX(-50%) translateY(-5px);
+            }
+        }
+        
+        .scroll-indicator svg {
+            width: 24px;
+            height: 24px;
+            stroke: var(--gold);
+        }
+        
+        /* Problem Section */
+        .problem {
+            padding: var(--section-padding) 0;
+            background: var(--white);
+            position: relative;
+        }
+        
+        .section-header {
+            text-align: center;
+            max-width: 700px;
+            margin: 0 auto 60px;
+        }
+        
+        .section-label {
+            display: inline-block;
+            padding: 6px 16px;
+            background: rgba(22, 160, 133, 0.1);
+            border-radius: 20px;
+            color: var(--green);
+            font-size: 14px;
+            font-weight: 600;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            margin-bottom: 16px;
+        }
+        
+        .section-title {
+            font-family: var(--font-display);
+            font-size: clamp(32px, 4vw, 48px);
+            font-weight: 700;
+            color: var(--navy);
+            margin-bottom: 20px;
+            line-height: 1.2;
+        }
+        
+        .section-subtitle {
+            font-size: 20px;
+            color: var(--gray);
+            font-weight: 300;
+        }
+        
+        /* Pain Points Grid */
+        .pain-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 60px;
+        }
+        
+        .pain-card {
+            padding: 32px;
+            background: var(--white);
+            border: 2px solid var(--gray-light);
+            border-radius: 16px;
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .pain-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 4px;
+            height: 0;
+            background: linear-gradient(180deg, var(--gold), var(--green));
+            transition: height 0.3s ease;
+        }
+        
+        .pain-card:hover {
+            border-color: var(--gold);
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+        }
+        
+        .pain-card:hover::before {
+            height: 100%;
+        }
+        
+        .pain-icon {
+            font-size: 48px;
+            margin-bottom: 20px;
+            display: block;
+        }
+        
+        .pain-card h3 {
+            font-family: var(--font-display);
+            font-size: 24px;
+            color: var(--navy);
+            margin-bottom: 12px;
+        }
+        
+        .pain-card p {
+            color: var(--gray);
+            line-height: 1.6;
+        }
+        
+        /* Scenarios Preview */
+        .scenarios {
+            padding: var(--section-padding) 0;
+            background: linear-gradient(180deg, var(--cream) 0%, var(--white) 100%);
+        }
+        
+        .scenarios-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 24px;
+            margin-top: 60px;
+        }
+        
+        .scenario-card {
+            background: var(--white);
+            border-radius: 20px;
+            padding: 32px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+        
+        .scenario-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.15);
+        }
+        
+        .scenario-number {
+            display: inline-block;
+            width: 50px;
+            height: 50px;
+            background: linear-gradient(135deg, var(--gold), var(--gold-light));
+            color: var(--navy);
+            font-family: var(--font-display);
+            font-size: 24px;
+            font-weight: 700;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 20px;
+        }
+        
+        .scenario-card h3 {
+            font-family: var(--font-display);
+            font-size: 26px;
+            color: var(--navy);
+            margin-bottom: 12px;
+        }
+        
+        .scenario-card .subtitle {
+            font-size: 16px;
+            color: var(--gray);
+            font-style: italic;
+            margin-bottom: 16px;
+        }
+        
+        .scenario-loss {
+            font-size: 28px;
+            font-weight: 700;
+            color: var(--red);
+            margin-top: 16px;
+        }
+        
+        /* Test Section */
+        .test-section {
+            padding: var(--section-padding) 0;
+            background: var(--navy);
+            color: var(--white);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .test-section::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -10%;
+            width: 600px;
+            height: 600px;
+            background: radial-gradient(circle, rgba(212, 175, 55, 0.15) 0%, transparent 70%);
+            border-radius: 50%;
+        }
+        
+        .test-content {
+            position: relative;
+            z-index: 2;
+            max-width: 600px;
+            margin: 0 auto;
+            text-align: center;
+        }
+        
+        .test-content h2 {
+            font-family: var(--font-display);
+            font-size: clamp(32px, 4vw, 48px);
+            margin-bottom: 24px;
+        }
+        
+        .test-content p {
+            font-size: 20px;
+            color: var(--cream);
+            margin-bottom: 40px;
+        }
+        
+        .form-group {
+            margin-bottom: 24px;
+            text-align: left;
+        }
+        
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            color: var(--gold);
+            font-weight: 600;
+        }
+        
+        .form-group input {
+            width: 100%;
+            padding: 16px 20px;
+            font-size: 16px;
+            border: 2px solid rgba(212, 175, 55, 0.3);
+            border-radius: 12px;
+            background: rgba(255, 255, 255, 0.1);
+            color: var(--white);
+            transition: all 0.3s ease;
+        }
+        
+        .form-group input::placeholder {
+            color: rgba(255, 255, 255, 0.5);
+        }
+        
+        .form-group input:focus {
+            outline: none;
+            border-color: var(--gold);
+            background: rgba(255, 255, 255, 0.15);
+        }
+        
+        .submit-button {
+            width: 100%;
+            padding: 20px;
+            background: linear-gradient(135deg, var(--gold), var(--gold-light));
+            color: var(--navy);
+            font-family: var(--font-body);
+            font-size: 18px;
+            font-weight: 700;
+            border: none;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 10px 30px rgba(212, 175, 55, 0.3);
+        }
+        
+        .submit-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 40px rgba(212, 175, 55, 0.5);
+        }
+        
+        .privacy-note {
+            font-size: 14px;
+            color: var(--gray-light);
+            margin-top: 16px;
+            text-align: center;
+        }
+        
+        /* Webinar Connection */
+        .webinar-bridge {
+            padding: var(--section-padding) 0;
+            background: linear-gradient(135deg, var(--green) 0%, var(--green-dark) 100%);
+            color: var(--white);
+            text-align: center;
+        }
+        
+        .webinar-bridge h2 {
+            font-family: var(--font-display);
+            font-size: clamp(32px, 4vw, 48px);
+            margin-bottom: 24px;
+        }
+        
+        .webinar-bridge p {
+            font-size: 20px;
+            max-width: 800px;
+            margin: 0 auto 40px;
+            color: rgba(255, 255, 255, 0.9);
+        }
+        
+        .webinar-highlight {
+            display: inline-block;
+            padding: 12px 24px;
+            background: rgba(255, 255, 255, 0.2);
+            border-radius: 30px;
+            font-weight: 600;
+            margin-bottom: 32px;
+        }
+        
+        /* Expert Section */
+        .expert {
+            padding: var(--section-padding) 0;
+            background: var(--white);
+        }
+        
+        .expert-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+        
+        .expert-image {
+            position: relative;
+        }
+        
+        .expert-image::before {
+            content: '';
+            position: absolute;
+            top: -20px;
+            left: -20px;
+            right: 20px;
+            bottom: 20px;
+            background: linear-gradient(135deg, var(--gold), var(--green));
+            border-radius: 20px;
+            z-index: -1;
+        }
+        
+        .expert-image img {
+            width: 100%;
+            height: auto;
+            border-radius: 20px;
+            display: block;
+        }
+        
+        .expert-text h2 {
+            font-family: var(--font-display);
+            font-size: clamp(32px, 4vw, 48px);
+            margin-bottom: 24px;
+            color: var(--navy);
+        }
+        
+        .expert-text h3 {
+            font-size: 20px;
+            color: var(--gold);
+            margin-bottom: 16px;
+        }
+        
+        .expert-text p {
+            color: var(--gray);
+            margin-bottom: 20px;
+            line-height: 1.8;
+        }
+        
+        .credentials {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 16px;
+            margin-top: 32px;
+        }
+        
+        .credential-item {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        
+        .credential-icon {
+            width: 40px;
+            height: 40px;
+            background: rgba(22, 160, 133, 0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 20px;
+        }
+        
+        .credential-text {
+            font-size: 14px;
+            color: var(--navy);
+            font-weight: 600;
+        }
+        
+        /* Testimonials */
+        .testimonials {
+            padding: var(--section-padding) 0;
+            background: var(--cream);
+        }
+        
+        .testimonial-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 60px;
+        }
+        
+        .testimonial-card {
+            background: var(--white);
+            padding: 32px;
+            border-radius: 16px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+        }
+        
+        .testimonial-stars {
+            color: var(--gold);
+            font-size: 20px;
+            margin-bottom: 16px;
+        }
+        
+        .testimonial-text {
+            color: var(--navy);
+            line-height: 1.7;
+            margin-bottom: 20px;
+            font-style: italic;
+        }
+        
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        
+        .author-avatar {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--gold), var(--green));
+        }
+        
+        .author-info h4 {
+            font-size: 16px;
+            color: var(--navy);
+            font-weight: 600;
+        }
+        
+        .author-info p {
+            font-size: 14px;
+            color: var(--gray);
+        }
+        
+        /* Footer */
+        footer {
+            background: var(--navy);
+            color: var(--white);
+            padding: 60px 0 30px;
+            text-align: center;
+        }
+        
+        .footer-content p {
+            color: var(--gray-light);
+            margin-bottom: 16px;
+        }
+        
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin-top: 20px;
+        }
+        
+        .footer-links a {
+            color: var(--gold);
+            text-decoration: none;
+            font-size: 14px;
+            transition: color 0.3s ease;
+        }
+        
+        .footer-links a:hover {
+            color: var(--gold-light);
+        }
+        
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero-stats {
+                flex-direction: column;
+                gap: 20px;
+            }
+            
+            .expert-content {
+                grid-template-columns: 1fr;
+            }
+            
+            .credentials {
+                grid-template-columns: 1fr;
+            }
+            
+            .pain-grid,
+            .scenarios-grid,
+            .testimonial-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <span class="hero-label">Бесплатный тест</span>
+                <h1>
+                    Вы зарабатываете<br>
+                    <span class="highlight">в 3 раза меньше</span><br>
+                    своих возможностей
+                </h1>
+                <p class="hero-subtitle">
+                    И дело не в навыках, не в кризисе, не в конкуренции.<br>
+                    Дело в том, что происходит в вашей голове.
+                </p>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-number">7</span>
+                        <span class="stat-label">минут на тест</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">5</span>
+                        <span class="stat-label">денежных сценариев</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">2000+</span>
+                        <span class="stat-label">прошли тест</span>
+                    </div>
+                </div>
+                <a href="#test" class="cta-button">Пройти тест бесплатно →</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <svg fill="none" viewBox="0 0 24 24" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19 14l-7 7m0 0l-7-7m7 7V3" />
+            </svg>
+        </div>
+    </section>
+
+    <!-- Problem Section -->
+    <section class="problem">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Проблема</span>
+                <h2 class="section-title">Узнайте себя?</h2>
+                <p class="section-subtitle">
+                    Эти ситуации знакомы каждой второй женщине, с которой я работаю
+                </p>
+            </div>
+            
+            <div class="pain-grid">
+                <div class="pain-card">
+                    <span class="pain-icon">😰</span>
+                    <h3>Стыдно называть цену</h3>
+                    <p>Клиент спрашивает стоимость — и у вас внутри всё сжимается. Голос дрожит. Хочется дать скидку, лишь бы не отказали.</p>
+                </div>
+                
+                <div class="pain-card">
+                    <span class="pain-icon">🔄</span>
+                    <h3>Деньги утекают сквозь пальцы</h3>
+                    <p>Заработали 200 тысяч — через неделю на счету ноль. Куда делись? Непонятно. Как будто кто-то включил слив.</p>
+                </div>
+                
+                <div class="pain-card">
+                    <span class="pain-icon">🚫</span>
+                    <h3>Саботируете рост</h3>
+                    <p>Предложили повышение — и вы заболели. Пришёл крупный клиент — затянули с ответом. Подсознание не пускает выше.</p>
+                </div>
+                
+                <div class="pain-card">
+                    <span class="pain-icon">😔</span>
+                    <h3>Работаете на износ</h3>
+                    <p>Вы делаете больше всех. Помогаете всем. Но почему-то повышение получают коллеги, а не вы. Обидно до слёз.</p>
+                </div>
+                
+                <div class="pain-card">
+                    <span class="pain-icon">🎭</span>
+                    <h3>Доказываете всем свою ценность</h3>
+                    <p>Берёте ещё один проект, ещё один курс, ещё один сертификат. Но чувство «я недостаточно хороша» не уходит.</p>
+                </div>
+                
+                <div class="pain-card">
+                    <span class="pain-icon">💔</span>
+                    <h3>Боитесь отвержения за успех</h3>
+                    <p>«Если я заработаю больше — друзья отвернутся. Мама осудит. Партнёр почувствует себя ниже». И вы остаётесь на месте.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Scenarios Preview -->
+    <section class="scenarios">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">5 сценариев</span>
+                <h2 class="section-title">Какой из них — ваш?</h2>
+                <p class="section-subtitle">
+                    Каждый сценарий работает на автомате и крадёт ваши деньги
+                </p>
+            </div>
+            
+            <div class="scenarios-grid">
+                <div class="scenario-card">
+                    <div class="scenario-number">1</div>
+                    <h3>ЖЕРТВА</h3>
+                    <p class="subtitle">«От меня ничего не зависит»</p>
+                    <p>Вы работаете больше других, но повышение получают коллеги. Чувствуете себя бессильной изменить ситуацию.</p>
+                    <div class="scenario-loss">-720 000₽ в год</div>
+                </div>
+                
+                <div class="scenario-card">
+                    <div class="scenario-number">2</div>
+                    <h3>СПАСАТЕЛЬ</h3>
+                    <p class="subtitle">«Стыдно брать деньги»</p>
+                    <p>Назвать цену — физически больно. Голос дрожит. Сразу даёте скидку. Боитесь показаться жадной.</p>
+                    <div class="scenario-loss">-2 160 000₽ в год</div>
+                </div>
+                
+                <div class="scenario-card">
+                    <div class="scenario-number">3</div>
+                    <h3>ДОКАЗАТЕЛЬ</h3>
+                    <p class="subtitle">«Должна всем доказать»</p>
+                    <p>Деньги есть, даже много. Но радости ноль. Постоянно сравниваете себя с другими и выгораете.</p>
+                    <div class="scenario-loss">ЖИЗНЬ — Выгорание</div>
+                </div>
+                
+                <div class="scenario-card">
+                    <div class="scenario-number">4</div>
+                    <h3>САБОТАЖНИК</h3>
+                    <p class="subtitle">«Деньги приходят и уходят»</p>
+                    <p>Заработали 200К — через неделю ноль. Машина сломалась, ребёнок заболел, налоги. Деньги не задерживаются.</p>
+                    <div class="scenario-loss">-240 000₽ накоплений</div>
+                </div>
+                
+                <div class="scenario-card">
+                    <div class="scenario-number">5</div>
+                    <h3>ЗАМОРОЖЕННЫЙ</h3>
+                    <p class="subtitle">«Боюсь роста»</p>
+                    <p>Повышение → заболели. Крупный клиент → затянули ответ. Подсознание не даёт двигаться вверх.</p>
+                    <div class="scenario-loss">-960 000₽ в год</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Test Section -->
+    <section class="test-section" id="test">
+        <div class="container">
+            <div class="test-content">
+                <h2>Узнайте свой денежный сценарий за 7 минут</h2>
+                <p>Введите ваш email — и получите доступ к тесту + подробный разбор вашего сценария</p>
+                
+                <form id="leadForm">
+                    <div class="form-group">
+                        <label for="name">Ваше имя</label>
+                        <input type="text" id="name" name="name" placeholder="Например, Анна" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" placeholder="your@email.com" required>
+                    </div>
+                    
+                    <button type="submit" class="submit-button">Получить тест бесплатно</button>
+                    
+                    <p class="privacy-note">
+                        🔒 Ваши данные в безопасности. Никакого спама.
+                    </p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Webinar Bridge -->
+    <section class="webinar-bridge">
+        <div class="container">
+            <span class="webinar-highlight">💎 БОНУС</span>
+            <h2>Узнали свой сценарий?<br>Приходите на вебинар!</h2>
+            <p>
+                После теста вы получите приглашение на <strong>бесплатный вебинар</strong><br>
+                «<strong>9 фатальных ошибок в мышлении о деньгах</strong>»
+            </p>
+            <p>
+                Я покажу вам, <strong>какие убеждения создают эти сценарии</strong><br>
+                и блокируют ваш доход на подсознательном уровне.
+            </p>
+            <a href="#test" class="cta-button" style="background: var(--white); color: var(--green);">Хочу на вебинар →</a>
+        </div>
+    </section>
+
+    <!-- Expert Section -->
+    <section class="expert">
+        <div class="container">
+            <div class="expert-content">
+                <div class="expert-image">
+                    <!-- Placeholder для фото эксперта -->
+                    <div style="width: 100%; aspect-ratio: 3/4; background: linear-gradient(135deg, var(--navy) 0%, var(--navy-light) 100%); border-radius: 20px; display: flex; align-items: center; justify-content: center; color: var(--gold); font-size: 24px; font-family: var(--font-display);">
+                        Фото<br>Виктории
+                    </div>
+                </div>
+                
+                <div class="expert-text">
+                    <h2>Виктория Романовских</h2>
+                    <h3>Психолог, эксперт по денежному мышлению</h3>
+                    
+                    <p>
+                        Уже более 10 лет помогаю женщинам выходить на новый уровень дохода через работу с подсознанием.
+                    </p>
+                    
+                    <p>
+                        Я не верю в «волшебные таблетки» и аффirmации. Я работаю с реальными психологическими механизмами, которые блокируют ваш доход.
+                    </p>
+                    
+                    <p>
+                        За эти годы через мои программы прошло более 1500 женщин. И я точно знаю: <strong>проблема не в вас. Проблема — в программах, которые вы не выбирали.</strong>
+                    </p>
+                    
+                    <div class="credentials">
+                        <div class="credential-item">
+                            <div class="credential-icon">✓</div>
+                            <span class="credential-text">10+ лет практики</span>
+                        </div>
+                        <div class="credential-item">
+                            <div class="credential-icon">✓</div>
+                            <span class="credential-text">1500+ клиенток</span>
+                        </div>
+                        <div class="credential-item">
+                            <div class="credential-icon">✓</div>
+                            <span class="credential-text">Сертифицированный психолог</span>
+                        </div>
+                        <div class="credential-item">
+                            <div class="credential-icon">✓</div>
+                            <span class="credential-text">Автор методики</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Отзывы</span>
+                <h2 class="section-title">Что говорят те, кто прошёл тест</h2>
+            </div>
+            
+            <div class="testimonial-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p class="testimonial-text">
+                        «Я прошла тест и просто обалдела. Это же про меня! Особенно сценарий СПАСАТЕЛЬ. Я всю жизнь стыдилась просить деньги. Теперь понимаю, откуда это.»
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar"></div>
+                        <div class="author-info">
+                            <h4>Анна М.</h4>
+                            <p>психолог, 34 года</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p class="testimonial-text">
+                        «Сначала думала — ну что мне даст какой-то тест. Но когда прочитала результат про сценарий ЗАМОРОЖЕННЫЙ, мурашки по коже. Это про меня на 100%. Спасибо!»
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar"></div>
+                        <div class="author-info">
+                            <h4>Мария К.</h4>
+                            <p>маркетолог, 41 год</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p class="testimonial-text">
+                        «Узнала себя в сценарии ДОКАЗАТЕЛЬ. Постоянно беру новые проекты, доказываю всем, что чего-то стою. Но счастья от денег нет. Хочу это изменить.»
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar"></div>
+                        <div class="author-info">
+                            <h4>Елена С.</h4>
+                            <p>предприниматель, 38 лет</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2026 Виктория Романовских. Все права защищены.</p>
+                <div class="footer-links">
+                    <a href="#">Политика конфиденциальности</a>
+                    <a href="#">Условия использования</a>
+                    <a href="#">Контакты</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Form submission
+        document.getElementById('leadForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const name = document.getElementById('name').value;
+            const email = document.getElementById('email').value;
+            
+            // Здесь интеграция с вашим email-сервисом (Mailchimp, GetResponse и т.д.)
+            console.log('Lead captured:', { name, email });
+            
+            // Редирект на страницу с тестом или показать модалку
+            alert(`Спасибо, ${name}! Проверьте почту ${email} — там ссылка на тест.`);
+            
+            // Или редирект:
+            // window.location.href = '/test-page';
+        });
+        
+        // Scroll animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+        
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+        
+        document.querySelectorAll('.pain-card, .scenario-card, .testimonial-card').forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(30px)';
+            el.style.transition = 'all 0.6s ease-out';
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>
